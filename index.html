@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>EASON STORE — 一家什么都做一点的店</title>
+<meta name="description" content="EASON STORE 主站：学习工具、测评、互动故事、商业 Demo 与实验项目，全部分站从一个门进入。" />
+<meta name="theme-color" content="#F6F1E4" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="EASON STORE" />
+<meta property="og:title" content="EASON STORE — 一家什么都做一点的店" />
+<meta property="og:description" content="学习工具、测评、互动故事、商业 Demo 与实验项目，全部分站从一个门进入。" />
+<meta property="og:url" content="https://easonstore.com/" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='0,0 20,0 12,32 0,32' fill='%230E5C4F'/%3E%3Cpolygon points='20,0 32,0 32,32 12,32' fill='%23E9A23B'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="mark"></span>EASON STORE</a>
+    <nav class="nav-links">
+      <a href="#shelves">货架</a>
+      <a href="#directory">全部分站</a>
+      <a href="#about">关于</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <a class="nav-btn" href="#directory">进店</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>Independent shop · easonstore.com</span>
+        <h1>EASON<span class="st">STORE</span></h1>
+        <p class="lead">一家什么都做一点的店：<strong>学习工具、测评、互动故事、商业 Demo</strong>，还有几个没上线的实验。全部从一个门进来。</p>
+        <div class="hero-actions">
+          <a class="btn fill" href="#directory">逛全部站点 <span class="ar">→</span></a>
+          <a class="btn line" href="#shelves">先看货架</a>
+        </div>
+      </div>
+      <div class="composition" aria-hidden="true">
+        <div class="comp-frame"></div>
+        <div class="shape s-jade"></div>
+        <div class="shape s-saffron"></div>
+        <div class="shape s-plum"></div>
+        <div class="shape s-ink"></div>
+        <div class="shape s-outline"></div>
+        <div class="comp-tag"><b>10 / SITES</b><small>5 live · 1 test · 3 inside</small></div>
+        <div class="comp-label">Easonstore.com — 2026</div>
+        <div class="comp-caption">Fig. 1 — 一家什么都做一点的小店</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <span>Now open</span>
+      <span class="dotline"></span>
+      <b>学习工具 · 测评 · 互动故事 · 商业 Demo · 实验</b>
+    </div>
+  </div>
+
+  <section id="shelves">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>四排<span>货架</span></h2>
+        <p>Everything in one box.<br>Pick a shelf, or browse all.</p>
+      </div>
+      <div class="shelves">
+        <a class="shelf" href="#directory" data-jump="learn" style="--accent:var(--jade)">
+          <span class="num">A — 01 / 4 个站</span>
+          <h3>学习工具</h3>
+          <p>问一道题、备一节课、测一次历史人物。都是为“学会”做的小工具。</p>
+          <span class="go">↗</span>
+        </a>
+        <a class="shelf" href="#directory" data-jump="content" style="--accent:var(--saffron)">
+          <span class="num">B — 02 / 2 个站</span>
+          <h3>测评与故事</h3>
+          <p>一次天赋测评，一个能玩出 15 个结局的间谍故事。</p>
+          <span class="go">↗</span>
+        </a>
+        <a class="shelf" href="#directory" data-jump="tools" style="--accent:var(--plum)">
+          <span class="num">C — 03 / 2 个站</span>
+          <h3>工具与商业</h3>
+          <p>给真实业务做的 Demo 和完整系统，能点、能算、能验收。</p>
+          <span class="go">↗</span>
+        </a>
+        <a class="shelf" href="#directory" data-jump="lab" style="--accent:var(--ink)">
+          <span class="num">D — 04 / 2 个站</span>
+          <h3>实验与中转</h3>
+          <p>还没上线的内部项目：AI 数据通道、多 AI 议会。</p>
+          <span class="go">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="directory" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>全部<span>分站</span></h2>
+        <p>One door, every site.<br><button class="random" type="button" id="random">随机逛一个 ↗</button></p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按类别筛选">
+        <button type="button" class="filter on" data-filter="all" aria-pressed="true">全部 <span>10</span></button>
+        <button type="button" class="filter" data-filter="learn" aria-pressed="false">学习 <span>4</span></button>
+        <button type="button" class="filter" data-filter="content" aria-pressed="false">内容 <span>2</span></button>
+        <button type="button" class="filter" data-filter="tools" aria-pressed="false">工具 <span>2</span></button>
+        <button type="button" class="filter" data-filter="lab" aria-pressed="false">实验 <span>2</span></button>
+      </div>
+
+      <div class="list" id="list">
+        <a class="row" data-cat="learn" data-live="true" href="https://question.easonstore.com/">
+          <span class="idx">001</span>
+          <div class="name"><h3>我有一道题</h3><p>Question / 拍一道题，看看怎么做</p></div>
+          <span class="host">question.easonstore.com</span>
+          <span class="status live">在线</span><span class="arw">↗</span>
+        </a>
+        <a class="row" data-cat="learn" data-live="true" href="https://ke.easonstore.com/">
+          <span class="idx">002</span>
+          <div class="name"><h3>课文工坊</h3><p>Kewen / 英语老师的备课台</p></div>
+          <span class="host">ke.easonstore.com</span>
+          <span class="status live">在线</span><span class="arw">↗</span>
+        </a>
+        <a class="row" data-cat="learn" data-live="true" href="https://chengqianchen0425-dot.github.io/sanguo-quiz/">
+          <span class="idx">003</span>
+          <div class="name"><h3>三国人物 quiz</h3><p>Sanguo / 中英双语历史人物测试</p></div>
+          <span class="host">sanguo.easonstore.com</span>
+          <span class="status move">迁移中</span><span class="arw">↗</span>
+        </a>
+        <a class="row" data-cat="learn" data-live="true" href="https://halloween.easonstore.com/">
+          <span class="idx">004</span>
+          <div class="name"><h3>万圣节 quiz</h3><p>Halloween / 节日限定小测试</p></div>
+          <span class="host">halloween.easonstore.com</span>
+          <span class="status live">在线</span><span class="arw">↗</span>
+        </a>
+
+        <a class="row" data-cat="content" data-live="true" href="https://ce.easonstore.com/">
+          <span class="idx">005</span>
+          <div class="name"><h3>天赋成长测评</h3><p>Talent / 找到自己擅长的那一面</p></div>
+          <span class="host">ce.easonstore.com</span>
+          <span class="status live">在线</span><span class="arw">↗</span>
+        </a>
+        <a class="row" data-cat="content" data-live="true" href="https://chengqianchen0425-dot.github.io/thirdman/">
+          <span class="idx">006</span>
+          <div class="name"><h3>第三人</h3><p>Story / 替金·菲尔比做五个决定</p></div>
+          <span class="host">thirdman.easonstore.com</span>
+          <span class="status live">在线</span><span class="arw">↗</span>
+        </a>
+
+        <a class="row" data-cat="tools" data-live="true" href="https://chengqianchen0425-dot.github.io/ledger-rent-adjust-demo/">
+          <span class="idx">007</span>
+          <div class="name"><h3>租赁 ERP Demo</h3><p>Ledger / 台账调租与补偿协议</p></div>
+          <span class="host">ledger.easonstore.com</span>
+          <span class="status test">测试</span><span class="arw">↗</span>
+        </a>
+        <div class="row" data-cat="tools" data-live="false">
+          <span class="idx">008</span>
+          <div class="name"><h3>租赁 ERP 完整版</h3><p>Lease ERP / 私有系统，未公开</p></div>
+          <span class="host">private</span>
+          <span class="status inside">内部</span><span class="arw">·</span>
+        </div>
+
+        <div class="row" data-cat="lab" data-live="false">
+          <span class="idx">009</span>
+          <div class="name"><h3>AI 数据总线</h3><p>AI Data Bus / 多 AI 之间的数据通道</p></div>
+          <span class="host">private</span>
+          <span class="status inside">内部</span><span class="arw">·</span>
+        </div>
+        <div class="row" data-cat="lab" data-live="false">
+          <span class="idx">010</span>
+          <div class="name"><h3>Muse 议会</h3><p>Muse Council / 多 AI 辩论与求助</p></div>
+          <span class="host">private</span>
+          <span class="status inside">内部</span><span class="arw">·</span>
+        </div>
+      </div>
+      <p class="list-note" id="listNote">10 个站 · 5 个在线 · 1 个迁移中 · 1 个测试 · 3 个内部</p>
+    </div>
+  </section>
+
+  <section id="about" style="padding-top:0">
+    <div class="wrap about">
+      <div class="about-card">
+        <div class="k">04 — About the shop</div>
+        <h2>一个人，<br><span>一堆站点。</span></h2>
+        <p>我做设计、写代码、也做点小工具。这个站是门面，也是中转站：上面是招牌，下面是所有分站的入口。</p>
+        <div class="facts">
+          <div><small>Est.</small><b>2019</b></div>
+          <div><small>Based in</small><b>Shanghai</b></div>
+          <div><small>在线</small><b>5 个站</b></div>
+          <div><small>内部</small><b>3 个实验</b></div>
+        </div>
+      </div>
+      <div class="qa">
+        <details open><summary>这个站是干什么的？</summary><p>主站 + 中转站。把我做的学习工具、测评、故事和商业项目集中到一个门里，不用记七个网址。</p></details>
+        <details><summary>为什么做得这么杂？</summary><p>因为兴趣本来就杂。与其假装成一个垂直品牌，不如把“什么都做一点”做成特色。</p></details>
+        <details><summary>分站怎么来的？</summary><p>每个分站都是一个独立仓库，托管在 GitHub Pages，用 easonstore.com 的子域名绑定。</p></details>
+        <details><summary>可以合作吗？</summary><p>可以。工具、网站、AI 工作流都能聊，但只接我做得出差异的项目。</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="foot-top">
+      <h2>来店里<br><span>逛逛</span></h2>
+      <a class="foot-cta" href="mailto:hello@easonstore.com">hello@easonstore.com</a>
+    </div>
+    <div class="foot-grid">
+      <div><h4>Contact</h4><a href="mailto:hello@easonstore.com">hello@easonstore.com</a><a href="#">微信：easonstore</a></div>
+      <div><h4>Follow</h4><a href="#">小红书</a><a href="#">即刻</a><a href="https://github.com/chengqianchen0425-dot">GitHub</a></div>
+      <div><h4>Store</h4><a href="#shelves">货架</a><a href="#directory">全部分站</a><a href="#about">关于</a></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 EASON STORE</span><span>Made in Shanghai</span><span>easonstore.com</span></div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

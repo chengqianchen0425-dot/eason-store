@@ -1,0 +1,94 @@
+{
+  "github_user": "chengqianchen0425-dot",
+  "cloudflare_zone": "easonstore.com",
+  "sites": [
+    {
+      "site_id": "eason-store-hub",
+      "role": "domain",
+      "repository": "eason-store",
+      "source": "D:\\Projects\\eason-store",
+      "pages_url": "https://chengqianchen0425-dot.github.io/eason-store/",
+      "custom_hostname": "easonstore.com",
+      "action": "deploy",
+      "status": "pending",
+      "block_reason": null
+    },
+    {
+      "site_id": "sanguo-quiz-domain",
+      "role": "domain",
+      "repository": "sanguo-quiz",
+      "source": "main:/ (existing Pages source)",
+      "pages_url": "https://easonstore.com/",
+      "custom_hostname": "sanguo.easonstore.com",
+      "action": "move",
+      "status": "pending",
+      "block_reason": "waiting for hub verification and Cloudflare CNAME"
+    },
+    {
+      "site_id": "question-domain",
+      "role": "domain",
+      "repository": "question",
+      "source": "main:/ (existing Pages source)",
+      "pages_url": "https://question.easonstore.com/",
+      "custom_hostname": "question.easonstore.com",
+      "action": "preserve",
+      "status": "preserved",
+      "block_reason": null
+    },
+    {
+      "site_id": "kewen-domain",
+      "role": "domain",
+      "repository": "kewen",
+      "source": "main:/ (existing Pages source)",
+      "pages_url": "https://ke.easonstore.com/",
+      "custom_hostname": "ke.easonstore.com",
+      "action": "preserve",
+      "status": "preserved",
+      "block_reason": null
+    },
+    {
+      "site_id": "halloween-domain",
+      "role": "domain",
+      "repository": "halloween-quiz",
+      "source": "main:/ (existing Pages source)",
+      "pages_url": "https://halloween.easonstore.com/",
+      "custom_hostname": "halloween.easonstore.com",
+      "action": "preserve",
+      "status": "preserved",
+      "block_reason": null
+    },
+    {
+      "site_id": "talent-domain",
+      "role": "domain",
+      "repository": "talent-kit",
+      "source": "main:/ (existing Pages source)",
+      "pages_url": "https://ce.easonstore.com/",
+      "custom_hostname": "ce.easonstore.com",
+      "action": "preserve",
+      "status": "preserved",
+      "block_reason": null
+    },
+    {
+      "site_id": "thirdman-test",
+      "role": "test",
+      "repository": "thirdman",
+      "source": "main:/ (existing Pages source)",
+      "pages_url": "https://chengqianchen0425-dot.github.io/thirdman/",
+      "custom_hostname": null,
+      "action": "preserve",
+      "status": "preserved",
+      "block_reason": null
+    },
+    {
+      "site_id": "ledger-test",
+      "role": "test",
+      "repository": "ledger-rent-adjust-demo",
+      "source": "main:/ (existing Pages source)",
+      "pages_url": "https://chengqianchen0425-dot.github.io/ledger-rent-adjust-demo/",
+      "custom_hostname": null,
+      "action": "preserve",
+      "status": "preserved",
+      "block_reason": null
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+/* EASON STORE — shared top bar for sub-sites
+   Usage: put this file + the snippet before your site's header.
+   The bar is in normal flow (not fixed), so it never covers existing UI. */
+.eason-bar{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  height:40px;
+  padding:0 16px;
+  background:#17130F;
+  color:#F6F1E4;
+  font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+  font-size:11px;
+  letter-spacing:.04em;
+  position:relative;
+  z-index:9999;
+}
+.eason-bar a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:9px;opacity:.92}
+.eason-bar a:hover{opacity:1;color:#E9A23B}
+.eason-bar-mark{
+  width:16px;height:16px;display:block;position:relative;flex:0 0 auto;
+}
+.eason-bar-mark::before,.eason-bar-mark::after{content:"";position:absolute;inset:0}
+.eason-bar-mark::before{background:#0E5C4F;clip-path:polygon(0 0,100% 0,60% 100%,0 100%)}
+.eason-bar-mark::after{background:#E9A23B;clip-path:polygon(60% 0,100% 0,100% 100%,60% 100%);mix-blend-mode:multiply}
+.eason-bar-home{font-weight:700;letter-spacing:-.02em}
+.eason-bar-spacer{flex:1}
+.eason-bar-all{
+  font-family:ui-monospace,"SFMono-Regular","Cascadia Mono",Menlo,monospace;
+  font-size:9px;letter-spacing:.16em;text-transform:uppercase;
+  border:1px solid rgba(246,241,228,.35);
+  padding:5px 9px;
+}
+.eason-bar-all:hover{border-color:#E9A23B}
+@media(max-width:420px){.eason-bar{font-size:10px;padding:0 10px;gap:8px}}
