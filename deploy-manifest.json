@@ -10,8 +10,17 @@
       "pages_url": "https://chengqianchen0425-dot.github.io/eason-store/",
       "custom_hostname": "easonstore.com",
       "action": "deploy",
-      "status": "pending",
-      "block_reason": null
+      "status": "deployed-test",
+      "block_reason": null,
+      "verification": {
+        "checked_at_utc": "2026-11-28T00:00:00Z",
+        "http_status": 200,
+        "title": "EASON STORE — 一家什么都做一点的店",
+        "rows": 10,
+        "css_loaded": true,
+        "js_loaded": true,
+        "console_errors": 0
+      }
     },
     {
       "site_id": "sanguo-quiz-domain",
